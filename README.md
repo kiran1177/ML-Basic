@@ -1,62 +1,42 @@
 # Machine Learning
 
-A collection of practical notebooks covering Machine Learning concepts to build a strong foundation.
-
-This repository contains code written while learning Machine Learning, with topics organized to make learning, revision, and understanding easier for beginners.
+My hands-on Machine Learning notebooks, from the basics of tensors to a small end-to-end project.
 
 ## Topics Covered
 
 ### 1. Tensors
 
-Practical code demonstrating tensors and their dimensions using NumPy.
+- 0D, 1D and 2D Tensors
+- Vector vs Tensor Dimension
 
-- Introduction to Tensors (n-dimensional arrays)
-- 0D Tensor
-- 1D Tensor (Vector)
-- 2D Tensor
-- Checking Dimensions using `ndim`
-- Difference between Vector Dimension and Tensor Dimension
+### 2. Student Placement Prediction (Toy Project)
 
-## Repository Objectives
-
-- Practise Machine Learning concepts through hands-on coding.
-- Understand theoretical concepts through code.
-- Maintain organized notebooks for revision and reference.
-- Provide useful learning resources for beginners.
+- Data Preprocessing
+- Data Visualisation
+- Train-Test Split
+- Feature Scaling
+- Logistic Regression
+- Model Evaluation
+- Saving the Model
 
 ## Technologies Used
 
-- **Programming Language:** Python
-- **Library:** NumPy
-- **Development Tool:** Google Colab
-- **Version Control:** Git and GitHub
+Python, NumPy, Pandas, Matplotlib, scikit-learn, mlxtend, Google Colab
 
-## Getting Started
-
-The notebooks run in Google Colab, so no installation is needed.
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kiran1177/Machine-Learning/blob/main/ML_Tensor.ipynb)
-
-1. Click the **Open in Colab** button.
-2. Sign in with your Google account.
-3. Select **Runtime > Run all**.
 
 ## Repository Structure
 
 ```text
 Machine-Learning/
 ├── ML_Tensor.ipynb
+├── Demo_Project.ipynb
+├── placement.csv
+├── model.pk1
 └── README.md
 ```
-
-*Note: The repository structure may expand as more Machine Learning concepts are added.*
-
-## Contributions
-
-Suggestions and feedback that help improve the code and make Machine Learning concepts easier to understand are welcome.
 
 ---
 
 **LinkedIn:** [Kiran K. Rathod](https://www.linkedin.com/in/kiran-k-rathod-890926377/)
 
-**Thank you for visiting this repository!** ⭐
+**Thank you for visiting this repository!** 
